@@ -478,7 +478,7 @@ const style = document.createElement('style');
 style.innerHTML = `
 /* Game Window */
 #game_window {
-  height: 48em !important;
+  height: 50em !important;
 }
 
 /* Game Header */
@@ -721,7 +721,7 @@ ul li[id^="issue_"] {
   padding: 6px 10px !important;             /* Padding */
   border-radius: 4px !important;            /* Rounded corners */
   border: 1px solid #ccc !important;        /* Border */
-  margin: 10px 0 6px 0 !important;          /* Vertical margin */
+  margin: 18px 0 6px 0 !important;          /* Vertical margin */
 }
 
 /* Progress Bar Header Text */
